@@ -17,10 +17,10 @@ Create an image-based application and evaluate its output across available multi
 A working image-based prototype plus a fair comparison record for the models that could actually be tested.
 
 ## Completion checklist
-- [ ] Image use and task are appropriate.
-- [ ] Prototype runs or the access blocker is documented.
-- [ ] Model identities and shared test conditions are recorded.
-- [ ] Comparison criteria and observations are included.
+- [x] Image use and task are appropriate.
+- [x] Prototype runs or the access blocker is documented.
+- [x] Model identities and shared test conditions are recorded.
+- [x] Comparison criteria and observations are included.
 
 ## Save to GitHub
 Save code in `DAY-26/code_*.py`; include only permitted, non-sensitive sample assets. Commit with a message such as `Day 26: compare image model outputs`.
