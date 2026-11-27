@@ -17,11 +17,11 @@ Improve the manual agent with workflow structure, observable steps, and delibera
 A bounded tool-using agent with clear error paths and a useful redacted execution trace.
 
 ## Completion checklist
-- [ ] Workflow and termination rules are documented.
-- [ ] Tool execution and errors are traceable.
-- [ ] At least one successful and two failing cases are tested.
-- [ ] Secrets and sensitive content are excluded from logs.
-- [ ] Framework/API choice is identified.
+- [x] Workflow and termination rules are documented.
+- [x] Tool execution and errors are traceable.
+- [x] At least one successful and two failing cases are tested.
+- [x] Secrets and sensitive content are excluded from logs.
+- [x] Framework/API choice is identified.
 
 ## Save to GitHub
 Save implementation in `DAY-24/code_*.py` and example redacted traces here. Commit with a message such as `Day 24: trace and harden an agent workflow`.
