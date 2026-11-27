@@ -17,10 +17,10 @@ Create a small application that accepts an image and a question and returns a mo
 A working image-understanding prototype with a documented, permitted test image and a reviewed output.
 
 ## Completion checklist
-- [ ] Model and supported input requirements are checked.
-- [ ] Image use is permitted and non-sensitive.
-- [ ] Application passes image and prompt and displays a result.
-- [ ] Ambiguity and output limitations are noted.
+- [x] Model and supported input requirements are checked.
+- [x] Image use is permitted and non-sensitive.
+- [x] Application passes image and prompt and displays a result.
+- [x] Ambiguity and output limitations are noted.
 
 ## Save to GitHub
 Save code in `DAY-25/code_*.py`; avoid committing private images or large files. Commit with a message such as `Day 25: prototype image understanding`.
