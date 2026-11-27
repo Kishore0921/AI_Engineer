@@ -17,11 +17,11 @@ Integrate document ingestion, retrieval, and generation into an end-to-end chatb
 A working document chatbot with retrieved source references, clear failure behavior, and an end-to-end test record.
 
 ## Completion checklist
-- [ ] Documents are ingested with source metadata.
-- [ ] Chatbot retrieves relevant evidence before generation.
-- [ ] Answers expose their source documents.
-- [ ] Unsupported questions and failures are tested.
-- [ ] Implementation choice and test results are documented.
+- [x] Documents are ingested with source metadata.
+- [x] Chatbot retrieves relevant evidence before generation.
+- [x] Answers expose their source documents.
+- [x] Unsupported questions and failures are tested.
+- [x] Implementation choice and test results are documented.
 
 ## Save to GitHub
 Save code in `DAY-21/code_*.py`, sample data or rebuild instructions, and test results. Commit with a message such as `Day 21: build a source-grounded document chatbot`.
