@@ -17,10 +17,10 @@ Combine two or more modalities in one user workflow and demonstrate how informat
 A working or clearly bounded two-modality prototype with an understandable workflow diagram and test notes.
 
 ## Completion checklist
-- [ ] At least two modalities are genuinely used in one workflow.
-- [ ] Integration path and component choices are documented.
-- [ ] Valid and failure-path tests are recorded.
-- [ ] Privacy/consent and model limitations are addressed.
+- [x] At least two modalities are genuinely used in one workflow.
+- [x] Integration path and component choices are documented.
+- [x] Valid and failure-path tests are recorded.
+- [x] Privacy/consent and model limitations are addressed.
 
 ## Save to GitHub
 Save code in `DAY-28/code_*.py` and a small workflow diagram or text description here. Commit with a message such as `Day 28: integrate two AI modalities`.
