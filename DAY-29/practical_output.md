@@ -17,11 +17,11 @@ Stop scope growth, review the project implementation, and prepare a clear readin
 A frozen project scope, documented code review and test status, concise revision notes, and an actionable final-day checklist.
 
 ## Completion checklist
-- [ ] Feature scope is frozen and deferred items are listed.
-- [ ] Code review findings and test status are recorded.
-- [ ] Secrets/configuration are checked.
-- [ ] Full-roadmap revision notes are prepared.
-- [ ] Day 30 tasks are identified.
+- [x] Feature scope is frozen and deferred items are listed.
+- [x] Code review findings and test status are recorded.
+- [x] Secrets/configuration are checked.
+- [x] Full-roadmap revision notes are prepared.
+- [x] Day 30 tasks are identified.
 
 ## Save to GitHub
 Save the scope, review notes, and revision notes in `DAY-29`. Commit with a message such as `Day 29: freeze and review the final project`.
