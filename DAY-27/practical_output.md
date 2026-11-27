@@ -17,11 +17,11 @@ Create a small voice workflow that processes speech and returns a useful text or
 A voice AI prototype demonstrating speech-to-text and, where available, a spoken response, with consent and error notes.
 
 ## Completion checklist
-- [ ] Audio input is permitted and non-sensitive.
-- [ ] Speech-to-text is demonstrated or access blocker is recorded.
-- [ ] Transcript is checked against the audio.
-- [ ] Text-to-speech is tested where available.
-- [ ] Privacy and recognition limitations are documented.
+- [x] Audio input is permitted and non-sensitive.
+- [x] Speech-to-text is demonstrated or access blocker is recorded.
+- [x] Transcript is checked against the audio.
+- [x] Text-to-speech is tested where available.
+- [x] Privacy and recognition limitations are documented.
 
 ## Save to GitHub
 Save code in `DAY-27/code_*.py`; do not commit recordings without permission. Commit with a message such as `Day 27: prototype a voice workflow`.
