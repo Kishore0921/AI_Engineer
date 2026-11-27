@@ -17,11 +17,11 @@ Connect a model to two bounded tools and implement the tool-execution loop in ap
 A manual tool-using agent that invokes at least two useful tools through validated application-side execution.
 
 ## Completion checklist
-- [ ] Two tools have clear, bounded contracts.
-- [ ] Tool requests and arguments are validated.
-- [ ] Both tools are exercised in tests.
-- [ ] Unknown tools and tool failures are handled visibly.
-- [ ] No unsafe external side effects occur without explicit approval.
+- [x] Two tools have clear, bounded contracts.
+- [x] Tool requests and arguments are validated.
+- [x] Both tools are exercised in tests.
+- [x] Unknown tools and tool failures are handled visibly.
+- [x] No unsafe external side effects occur without explicit approval.
 
 ## Save to GitHub
 Save the implementation in `DAY-23/code_*.py` and record test interactions here. Commit with a message such as `Day 23: add two validated agent tools`.
