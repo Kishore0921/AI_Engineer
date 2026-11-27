@@ -17,11 +17,11 @@ Implement an agent-like loop with a small, explicit action set and a clear stopp
 A small agent workflow that can complete a bounded task and rejects or safely handles actions outside its declared scope.
 
 ## Completion checklist
-- [ ] Task scope and allowed actions are explicit.
-- [ ] Action arguments are checked before execution.
-- [ ] The loop has a stopping condition/step limit.
-- [ ] Invalid or failed actions are visible and safely handled.
-- [ ] Test observations are recorded.
+- [x] Task scope and allowed actions are explicit.
+- [x] Action arguments are checked before execution.
+- [x] The loop has a stopping condition/step limit.
+- [x] Invalid or failed actions are visible and safely handled.
+- [x] Test observations are recorded.
 
 ## Save to GitHub
 Save code in `DAY-22/code_*.py` and document the workflow here. Commit with a message such as `Day 22: build a controlled agent loop`.
